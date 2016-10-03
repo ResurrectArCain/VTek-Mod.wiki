@@ -1,0 +1,1 @@
+Resurrect © 2012 - 2016, VTek-Mod isn't under any copyright at all so go crazy.
